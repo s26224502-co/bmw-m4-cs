@@ -1,0 +1,207 @@
+/* BMW M4 CS Showcase - Custom Stylesheet (Modified from Space Science Template) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #090d16;
+  color: #e2e8f0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header & Navigation */
+#header {
+  background-color: #0f172a;
+  border-bottom: 3px solid #00a8e8; /* BMW M Light Blue */
+  padding: 15px 0;
+}
+
+#header .container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.brand-logo span {
+  color: #e63946; /* BMW M Red */
+}
+
+#navigation {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+#navigation li a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+#navigation li a:hover,
+#navigation li.selected a {
+  background-color: #e63946;
+  color: #ffffff;
+}
+
+/* Hero Banner (Replaces bg-home.jpg) */
+.hero-banner {
+  background: linear-gradient(rgba(9, 13, 22, 0.72), rgba(9, 13, 22, 0.88)), url('../images/m4-hero.jpg') center/cover no-repeat;
+  padding: 70px 20px;
+  text-align: center;
+  border-bottom: 2px solid #1e293b;
+}
+
+.hero-banner h1 {
+  font-size: 42px;
+  color: #ffffff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.hero-banner p {
+  font-size: 18px;
+  color: #94a3b8;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+/* Main Content Container */
+#body {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Rule (d): Visible Custom CSS Modification Box */
+#m4-custom-showcase {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-left: 6px solid #e63946;
+  border-right: 6px solid #00a8e8;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 10px 25px rgba(0, 168, 232, 0.2);
+}
+
+#m4-custom-showcase h2 {
+  color: #00a8e8;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.css-badge {
+  display: inline-block;
+  background-color: #1e293b;
+  border: 1px solid #00a8e8;
+  color: #38bdf8;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.m4-btn {
+  background-color: #e63946;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.m4-btn:hover {
+  background-color: #ff4d5a;
+  transform: translateY(-2px);
+}
+
+/* Feature Grid & Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.card {
+  background-color: #131c31;
+  border: 1px solid #27354f;
+  border-radius: 8px;
+  overflow: hidden;
+  padding-bottom: 15px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 2px solid #e63946;
+}
+
+.card h3 {
+  color: #ffffff;
+  padding: 15px 15px 8px 15px;
+}
+
+.card p {
+  color: #cbd5e1;
+  padding: 0 15px;
+  font-size: 14px;
+}
+
+/* Specs Table */
+.specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: #131c31;
+}
+
+.specs-table th, .specs-table td {
+  border: 1px solid #27354f;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.specs-table th {
+  background-color: #1e293b;
+  color: #00a8e8;
+  width: 35%;
+}
+
+/* Footer (Rule b: ID and Name on ALL pages) */
+#footer {
+  background-color: #060911;
+  border-top: 2px solid #1e293b;
+  text-align: center;
+  padding: 25px 20px;
+  margin-top: 50px;
+  color: #94a3b8;
+  font-size: 14px;
+}

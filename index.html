@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW M4 CS Showcase | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="header">
+    <div class="container">
+      <a href="index.html" class="brand-logo">BMW <span>M4 CS</span></a>
+      <ul id="navigation">
+        <li class="selected"><a href="index.html">Home</a></li>
+        <li><a href="about.html">Specs &amp; Tech</a></li>
+        <li><a href="projects.html">Gallery</a></li>
+        <li><a href="contact.html">M Club</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="hero-banner">
+    <h1>BMW M4 Competition Sport</h1>
+    <p>550 HP S58 TwinPower Turbo Inline-6 &bull; 0–100 km/h in 3.4 Seconds &bull; Nürburgring 7:21.989</p>
+    <a href="https://freewebsitetemplates.com/preview/space-science/index.html" target="_blank" class="m4-btn" style="text-decoration: none; display: inline-block;">
+      View Original Template
+    </a>
+  </div>
+
+  <div id="body">
+    <div id="m4-custom-showcase">
+      <span class="css-badge">Custom CSS &amp; JavaScript Feature</span>
+      <h2>M4 CS Sprint Time Estimator</h2>
+      <p style="margin-bottom: 15px;">
+        Enter a target speed between <strong>1 and 302 km/h</strong> to calculate the estimated 0-to-target acceleration time for the BMW M4 CS:
+      </p>
+      
+      <input type="number" id="targetSpeed" placeholder="Enter speed (e.g. 100 or 200)" min="1" max="302" style="padding: 10px; width: 230px; border-radius: 5px; border: none; color: #000; margin-right: 8px;">
+      <button class="m4-btn" onclick="estimateSprint()">Calculate Time</button>
+      
+      <p id="sprintOutput" style="margin-top: 15px; font-size: 16px; font-weight: bold; color: #fde047;"></p>
+    </div>
+
+    <h2 style="margin-top: 35px; color: #ffffff; text-transform: uppercase;">Engineering Highlights</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="images/m4-engine.jpg" alt="BMW M4 CS S58 Engine">
+        <h3>550 HP S58 Powerplant</h3>
+        <p>Boost pressure raised to 2.1 bar delivers 405 kW (550 hp) and 650 Nm of torque across a wide rev band.</p>
+      </div>
+      <div class="card">
+        <img src="images/m4-profile.jpg" alt="BMW M4 CS Exterior Profile">
+        <h3>Carbon Fiber Diet</h3>
+        <p>CFRP roof, hood, front splitter, and rear diffuser shave 20 kg compared to the standard M4 Competition.</p>
+      </div>
+      <div class="card">
+        <img src="images/m4-track.jpg" alt="BMW M4 CS on Track">
+        <h3>Track-Tuned M xDrive</h3>
+        <p>Bespoke camber settings, stiffer anti-roll bars, and rear-biased M xDrive built for apex precision.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer">
+    <p>Student ID: 26224502 | Name: GAUTHAM KRISHNA AJAIKUMAR | BMW M4 CS Showcase</p>
+  </div>
+
+  <script>
+    window.addEventListener("load", function() {
+      alert("Welcome to my BMW M4 CS Showcase website!");
+    });
+
+    function estimateSprint() {
+      const speed = parseFloat(document.getElementById("targetSpeed").value);
+      const output = document.getElementById("sprintOutput");
+
+      if (isNaN(speed) || speed <= 0) {
+        output.textContent = "Please enter a valid positive speed in km/h.";
+        return;
+      }
+
+      if (speed > 302) {
+        output.textContent = "Top speed is electronically limited to 302 km/h!";
+        return;
+      }
+
+      let seconds;
+      if (speed <= 100) {
+        seconds = ((speed / 100) * 3.4).toFixed(2);
+      } else {
+        seconds = (3.4 + ((speed - 100) / 100) * 7.7).toFixed(2);
+      }
+
+      output.textContent = "Estimated 0 to " + speed + " km/h time: " + seconds + " seconds.";
+    }
+  </script>
+
+</body>
+</html>
